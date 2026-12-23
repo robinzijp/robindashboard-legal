@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Robin Dashboard - Terms & Conditions</title>
+
+    <style>
+
+        body {
+
+            font-family: Arial, sans-serif;
+
+            max-width: 800px;
+
+            margin: 60px auto;
+
+            padding: 20px;
+
+            line-height: 1.7;
+
+            color: #333;
+
+        }
+
+        h1, h2 {
+
+            color: #183153;
+
+        }
+
+        footer {
+
+            margin-top: 50px;
+
+            color: #777;
+
+            font-size: 13px;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<h1>Robin Dashboard</h1>
+
+<h2>Terms & Conditions and Privacy Notice</h2>
+
+<p>
+
+Robin Dashboard is a personal, non-commercial
+
+application developed for private use.
+
+</p>
+
+<h2>1. Purpose</h2>
+
+<p>
+
+The application is intended to display information
+
+about a privately owned Volvo vehicle on a
+
+personal home dashboard.
+
+</p>
+
+<h2>2. Vehicle Data</h2>
+
+<p>
+
+The application may retrieve vehicle information
+
+through the official Volvo Cars APIs, including:
+
+</p>
+
+<ul>
+
+    <li>Battery charge level</li>
+
+    <li>Electric driving range</li>
+
+    <li>Charging status</li>
+
+    <li>Vehicle status information</li>
+
+</ul>
+
+<h2>3. Data Processing</h2>
+
+<p>
+
+Vehicle data is processed for personal use
+
+and may be stored locally on a privately
+
+managed Synology NAS.
+
+</p>
+
+<p>
+
+The application is not intended to sell,
+
+distribute or publicly disclose vehicle data.
+
+</p>
+
+<h2>4. Vehicle Control</h2>
+
+<p>
+
+The application is designed for read-only
+
+monitoring and does not intentionally send
+
+commands to control the vehicle.
+
+</p>
+
+<h2>5. Access and Security</h2>
+
+<p>
+
+Access to vehicle information requires
+
+authorization through Volvo ID.
+
+</p>
+
+<p>
+
+API credentials and access tokens are
+
+intended to be stored privately and are
+
+not included in publicly accessible
+
+dashboard files.
+
+</p>
+
+<h2>6. Availability</h2>
+
+<p>
+
+The application is provided for personal use
+
+without any guarantee of continuous
+
+availability or accuracy.
+
+</p>
+
+<h2>7. Changes</h2>
+
+<p>
+
+These terms may be updated when the
+
+application's functionality changes.
+
+</p>
+
+<footer>
+
+    Robin Dashboard<br>
+
+    Personal, non-commercial project<br>
+
+    Last updated: December 2026
+
+</footer>
+
+</body>
+
+</html>
